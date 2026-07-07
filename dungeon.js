@@ -691,5 +691,3 @@ if (lcPerson == 'Lucas [24]') {
 }
 */
 
-
-var timer1 = setInterval('mainMoveLoop()', ldDelay1);
